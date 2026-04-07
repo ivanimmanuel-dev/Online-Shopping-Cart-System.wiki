@@ -4,12 +4,13 @@ It simulates a simple store where users can add/remove items, calculate totals, 
 The project follows Test-Driven Development (TDD) principles to ensure all core functionality is thoroughly tested before the UI is built.
 
 # Project Structure
-/ProjectStarter/Project
 
-├─ main.c                # Function implementations
+├─ Project Starter/Project
 
-├─ main.h                # Declarations and constants
+       ├─ main.c                # Function implementations
 
-├─ UnitTestDriver.cpp    # Unit tests for all functions
+       ├─ main.h                # Declarations and constants
+
+       └─ UnitTestDriver.cpp    # Unit tests for all functions
 
 └─ README.md
