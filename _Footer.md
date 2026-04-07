@@ -6,15 +6,15 @@ The project follows Test-Driven Development (TDD) principles to ensure all core 
 # Project Structure
 
 ├─ Project Starter/Project
-
-       ├─ Project.slnx          # Solution File
-
-       ├─ main.c                # Function implementations
-
-       ├─ main.h                # Declarations and constants
-
-        ├─ Unit Test Driver 
-
-        └─ UnitTestDriver.cpp    # Unit tests for all functions
-
+├
+├       ├─ Project.slnx          # Solution File
+├
+├       ├─ main.c                # Function implementations
+├
+├       ├─ main.h                # Declarations and constants
+├
+├       ├─ UnitTestDriver        # Unit Test Folder
+├        
+├       └─ UnitTestDriver.cpp    # Unit tests for all functions
+├
 └─ README.md
