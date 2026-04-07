@@ -1,1 +1,1 @@
-Welcome to the Online-Shopping-Cart-System wiki!
+Welcome to the OSC wiki!
